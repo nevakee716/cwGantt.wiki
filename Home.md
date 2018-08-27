@@ -21,6 +21,10 @@ The layout will scan all of your hierarchy tree, and put it in a Gantt Chart
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwGantt/master/screen/1.jpg" alt="Drawing" style="width: 95%;"/>
 
+## Custom Display String Enhanced
+
+You can use the Custom Display String Enhanced specific to have the PopOut icon
+
 ## Node setup
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwGantt/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>

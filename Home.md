@@ -179,7 +179,56 @@ week:	Full ISO Week date format
 
 separated by one of the following characters: "/\-.,'<space>:
 
+## Scale
 
+Default scale when you arrived on the gantt, can be changed via buttons : 
+"day","week","month","quarter"
 
+## Fixed Column Map
 
+Set the option for the different default column of the gantt chart, you can choose the width or if it's hidden or not
 
+don't modify the scriptname
+```
+{
+    "startdate": {
+        "hide":false,
+        "scriptname": "startdate",
+        "width": "70"
+    },
+    "enddate": {
+        "hide":false,
+        "scriptname": "enddate",
+        "width": "70"
+    },
+    "duration": {
+        "hide":false,
+        "scriptname": "duration",
+        "width": "70"
+    },
+    "pccomplete": {
+        "hide":true,
+        "scriptname": "pccomplete",
+        "width": "50"
+    },
+    "taskname": {
+        "hide":false,
+        "scriptname": "taskname",
+        "width": "400"
+    }
+}
+
+```
+
+## Custom Column Map
+
+You can add a property to be display in the column.
+Choose the width, the label and the casewise scriptname
+
+```
+"customColumnMap": [{
+    "scriptname": "type",
+    "label": "Category",
+    "width": "70"
+}]
+```

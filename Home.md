@@ -33,11 +33,71 @@ The layout will scan all of your hierarchy tree, and put it in a Gantt Chart
 
 ### Json Configuration : 
 
-Enter the limit number of caracter where you will return line for the label of the node of the network
+Describe your configuration in a json object, then mimify it on https://www.cleancss.com/json-minify/
 
+```
+{
+            "nodes": [{
+                "nodeID": "projet_474185792",
+                "startDate": "STARTDATE",
+                "endDate": "ENDDATE",
+                "completion": "PERCENTCOMPLETE",
+                "finishToStart": [],
+                "startToStart": [],
+                "finishToFinish": [],
+                "milestone" : [],
+                "classStyle": "ggroupblack"
+            }, {
+                "nodeID": "projet_20027_205402790",
+                "startDate": "STARTDATE",
+                "endDate": "ENDDATE",
+                "completion": "PERCENTCOMPLETE",
+                "finishToStart": ["projet_20217_39247427"],
+                "startToStart": ["projet_20218_858571321"],
+                "finishToFinish": ["projet_20219_1725533778"],
+                "milestone" : ["projet_20027_2109559671"],
+                "classStyle": "gtaskred"
+            }],
+            "hiddenNodes": [""],
+            "complementaryNode": [],
+            "dateDisplayFormat": "mm/dd/yyyy",
+            "scale": "month",
+            "fixedColumnMap": {
+                "startdate": {
+                    "hide":false,
+                    "scriptname": "startdate",
+                    "width": "70"
+                },
+                "enddate": {
+                    "hide":false,
+                    "scriptname": "enddate",
+                    "width": "70"
+                },
+                "duration": {
+                    "hide":false,
+                    "scriptname": "duration",
+                    "width": "70"
+                },
+                "pccomplete": {
+                    "hide":true,
+                    "scriptname": "pccomplete",
+                    "width": "50"
+                },
+                "taskname": {
+                    "hide":false,
+                    "scriptname": "taskname",
+                    "width": "400"
+                }
+            },
+            "customColumnMap": [{
+                "scriptname": "type",
+                "label": "Category",
+                "width": "70"
+            }]
 
+        }
 
-
+```
 
 
 

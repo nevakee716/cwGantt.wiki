@@ -132,28 +132,51 @@ If you want to add a side Node, use this option.
 Select the format of display of your dates :
 
 h:	Hour (1-12)
+
 hh:	Hour (01-12)
+
 pm:	am/pm indicator
+
 PM:	AM/PM indicator
+
 H:	Hour (0-23)
+
 HH:	Hour (01-23)
+
 mi:	Minutes (1-59)
+
 MI:	Minutes (01-59)
+
 d:	Day (1-31)
+
 dd:	Day (01-31)
+
 day:	Abbreviated day of week
+
 DAY:	Day of week
+
 m:	Month (1-12)
+
 mm:	Month (01-12)
+
 mon:	Abbreviated month text
+
 month:	Full month text
+
 yy:	Year, excluding century
+
 yyyy:	Year
+
 q:	Quarter (1-4)
+
 qq:	Quarter (Q1-Q4)
+
 w:	ISO Week number (1-53)
+
 ww:	ISO Week number (01-53)
+
 week:	Full ISO Week date format
+
 separated by one of the following characters: "/\-.,'<space>:
 
 
